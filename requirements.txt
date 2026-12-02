@@ -1,0 +1,8 @@
+streamlit
+google-genai
+python-dotenv
+rdkit
+scikit-learn
+numpy
+pandas
+joblib
